@@ -14,7 +14,7 @@ Docker builds an **image** once: Python, PyTorch and the Depth Pro 2 code (sever
 Every run creates a temporary **container** from that image, processes the file and is removed
 (`--rm`). Your files, results and model weights stay in the `input`, `output` and `models` folders.
 
-1. **Download the project.** Clone it with `git clone <repository URL>`, or download the ZIP and
+1. **Download the project.** Clone it with `git clone https://github.com/gabrielaleluia/Docker-Depth-Pro2.git`, or download the ZIP and
    extract it to a folder without special characters, for example `C:\AI\depthpro2-docker`.
 2. **Start Docker Desktop** and wait until it shows "Engine running". In
    *Settings → General*, "Use the WSL 2 based engine" must be on.

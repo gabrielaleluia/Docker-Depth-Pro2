@@ -15,7 +15,7 @@ Cada execução cria um **container** temporário a partir dessa imagem, process
 apagado (`--rm`). Os seus arquivos, os resultados e os pesos dos modelos ficam nas pastas
 `input`, `output` e `models`.
 
-1. **Baixe o projeto.** Clone com `git clone <URL do repositório>`, ou baixe o ZIP e extraia numa
+1. **Baixe o projeto.** Clone com `git clone https://github.com/gabrielaleluia/Docker-Depth-Pro2.git`, ou baixe o ZIP e extraia numa
    pasta sem caracteres especiais, por exemplo `C:\AI\depthpro2-docker`.
 2. **Abra o Docker Desktop** e espere aparecer "Engine running". Em
    *Settings → General*, a opção "Use the WSL 2 based engine" precisa estar ligada.
