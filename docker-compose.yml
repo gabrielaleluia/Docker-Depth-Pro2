@@ -1,0 +1,19 @@
+services:
+  depthpro2:
+    build: .
+    image: depthpro2:local
+    working_dir: /app
+    environment:
+      # Pesos baixados da CDN da Apple ficam em models/torch/hub/checkpoints (persistem entre execucoes)
+      - TORCH_HOME=/models/torch
+    volumes:
+      - ./input:/input
+      - ./output:/output
+      - ./models:/models
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [ gpu ]
