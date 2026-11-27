@@ -1,9 +1,3 @@
-# Pastas que nao vao para o repositorio / Folders not committed
-test/
-
-# Repositorio git proprio (custom node do ComfyUI) / Separate git repository (ComfyUI custom node)
-comfyui-depthpro2-remote/
-
 # models: so a pasta vazia, sem os pesos baixados (GBs) / models: only the empty folder, no downloaded weights (GBs)
 models/*
 !models/.gitkeep
