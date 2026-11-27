@@ -5,6 +5,10 @@
 Runs Apple's [Depth Pro 2](https://github.com/apple-aiml-research/ml-depth-pro-2) locally in a Docker
 container, using your NVIDIA GPU. Works on images and videos, through the official `depth-pro-2` CLI.
 
+## Example
+
+https://github.com/user-attachments/assets/c105650c-7ffe-490d-bdf9-1d03d0f11a7e
+
 ## Prerequisites
 - Windows 10/11 with a current NVIDIA driver.
 - Docker Desktop using the WSL2 backend.
